@@ -1,1 +1,10 @@
-[]
+[
+  {
+    "name": "Özgem",
+    "kind": "eat",
+    "status": "been",
+    "type": "Turkse specialiteiten",
+    "area": "Sleepstraat 95, 9000 Gent",
+    "rating": 5
+  }
+]
